@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 5000;
 
 
 app.get("/", (req, res) => {
- res.send("Version 2 deployed successfully ");
+ res.send("Version 2 deployed successfully  ";
 });
 
 
